@@ -1,0 +1,96 @@
+<form class="elicit">
+  <div class="elicit-header">
+    <svg viewBox="0 0 20 20" fill="currentColor"><path d="M11.586 2a1.5 1.5 0 0 1 1.06.44l2.914 2.914a1.5 1.5 0 0 1 .44 1.06V16.5a1.5 1.5 0 0 1-1.5 1.5h-9a1.5 1.5 0 0 1-1.492-1.347L4 16.5v-13A1.5 1.5 0 0 1 5.5 2zM5.5 3a.5.5 0 0 0-.5.5v13a.5.5 0 0 0 .5.5h9a.5.5 0 0 0 .5-.5V7h-2.5A1.5 1.5 0 0 1 11 5.5V3zm7.04 10.304a.5.5 0 0 1 .92.392c-.295.69-.871 1.304-1.66 1.304-.487 0-.892-.234-1.2-.574-.309.34-.713.574-1.2.574-.486 0-.892-.233-1.2-.574-.31.34-.714.574-1.2.574a.5.5 0 0 1 0-1c.212 0 .52-.18.74-.696l.034-.067a.5.5 0 0 1 .886.067c.221.516.528.696.74.696.213 0 .52-.18.74-.696l.035-.067a.5.5 0 0 1 .885.067c.22.516.527.696.74.696s.519-.18.74-.696m0-4a.5.5 0 0 1 .92.392c-.295.69-.871 1.304-1.66 1.304-.487 0-.892-.234-1.2-.574-.309.34-.713.574-1.2.574-.486 0-.892-.233-1.2-.574-.31.34-.714.574-1.2.574a.5.5 0 0 1 0-1c.212 0 .52-.18.74-.696l.034-.067a.5.5 0 0 1 .886.067c.221.516.528.696.74.696.213 0 .52-.18.74-.696l.035-.067a.5.5 0 0 1 .885.067c.22.516.527.696.74.696s.519-.18.74-.696M12 5.5a.5.5 0 0 0 .5.5h2.293L12 3.207z"/></svg>
+    <span>DPIA details, Step 2</span>
+  </div>
+  <div class="elicit-body">
+
+    <div class="elicit-group">
+      <label class="elicit-question">How will data flow through the project?</label>
+      <p style="font-size: 13px; color: var(--color-text-tertiary); margin: 4px 0 8px;">Describe how data is collected, used, stored, and deleted. Where does the data come from? Who is it shared with? If you have a data flow diagram, summarise it here.</p>
+      <textarea class="elicit-textarea" data-name="nature" placeholder="Type your answer, or use the example below as a starting point."></textarea>
+      <div class="elicit-example"><button type="button" class="elicit-example-btn">Use example</button><div class="elicit-example-text">Pseudonymised records are extracted from the source system, transferred over an encrypted channel to the processor, analysed on their UK platform, and aggregate results are returned. Data is destroyed on contract exit.</div></div>
+    </div>
+
+    <div class="elicit-group">
+      <label class="elicit-question">Does any of this processing strike you as high risk in itself?</label>
+      <p style="font-size: 13px; color: var(--color-text-tertiary); margin: 4px 0 8px;">For example, large bulk transfers, enabling new types of analysis that participants may not have anticipated, or involving a processor without a strong security track record.</p>
+      <textarea class="elicit-textarea" data-name="nature_highrisk" placeholder="If nothing stands out, write 'None identified'."></textarea>
+    </div>
+
+    <div class="elicit-group">
+      <label class="elicit-question">What kinds of personal data are involved?</label>
+      <p style="font-size: 13px; color: var(--color-text-tertiary); margin: 4px 0 8px;">Tick all that apply. Special category data gets extra protection under Article 9 of the UK GDPR.</p>
+      <div class="elicit-pills" data-name="data_categories" data-multi="true">
+        <button type="button" class="elicit-pill" data-value="Health or medical data">Health or medical data</button>
+        <button type="button" class="elicit-pill" data-value="Genetic data">Genetic data</button>
+        <button type="button" class="elicit-pill" data-value="Biometric data">Biometric data</button>
+        <button type="button" class="elicit-pill" data-value="Racial or ethnic origin">Racial or ethnic origin</button>
+        <button type="button" class="elicit-pill" data-value="Political, religious, or philosophical beliefs">Beliefs or opinions</button>
+        <button type="button" class="elicit-pill" data-value="Sex life or sexual orientation">Sex life or orientation</button>
+        <button type="button" class="elicit-pill" data-value="Criminal offence data">Criminal offence data</button>
+        <button type="button" class="elicit-pill" data-value="Contact or demographic data">Contact or demographic</button>
+        <button type="button" class="elicit-pill" data-value="Financial data">Financial data</button>
+        <button type="button" class="elicit-pill" data-value="None of the above">None of the above</button>
+      </div>
+    </div>
+
+    <div class="elicit-group">
+      <label class="elicit-question">What is the scope of the processing?</label>
+      <p style="font-size: 13px; color: var(--color-text-tertiary); margin: 4px 0 8px;">How many participants, how much data per participant, how often it is processed, how long it is kept, and what geographical area it covers. Use placeholder figures if exact numbers are not yet known.</p>
+      <textarea class="elicit-textarea" data-name="scope" placeholder="Type your answer, or use the example below as a starting point."></textarea>
+      <div class="elicit-example"><button type="button" class="elicit-example-btn">Use example</button><div class="elicit-example-text">Around 50,000 participants (placeholder figure). A limited set of data fields. Continuous processing for three years. Retained for the contract term plus 30 days on the processor side. UK only.</div></div>
+    </div>
+
+    <div class="elicit-group">
+      <label class="elicit-question">What is the context of this processing?</label>
+      <p style="font-size: 13px; color: var(--color-text-tertiary); margin: 4px 0 8px;">Who are the data subjects and what is their relationship with the controller? Would they reasonably expect their data to be used this way? Are any groups particularly vulnerable? Is anything novel? Are there codes of conduct or certifications that apply?</p>
+      <textarea class="elicit-textarea" data-name="context" placeholder="Type your answer, or use the example below as a starting point."></textarea>
+      <div class="elicit-example"><button type="button" class="elicit-example-btn">Use example</button><div class="elicit-example-text">Data subjects are participants who gave broad research consent. The processing falls within that consent. No vulnerable sub groups beyond the general adult cohort. The processor is new but uses established tooling and holds ISO 27001.</div></div>
+    </div>
+
+    <div class="elicit-group">
+      <label class="elicit-question">What are the purposes and benefits?</label>
+      <p style="font-size: 13px; color: var(--color-text-tertiary); margin: 4px 0 8px;">What are you trying to achieve, what effect will it have on individuals, and what are the benefits to your organisation and to wider society?</p>
+      <textarea class="elicit-textarea" data-name="purposes" placeholder="Type your answer, or use the example below as a starting point."></textarea>
+      <div class="elicit-example"><button type="button" class="elicit-example-btn">Use example</button><div class="elicit-example-text">Deliver the specific analysis the project requires. No direct effect on individuals. Supports the organisation's objectives and, where relevant, wider public benefit.</div></div>
+    </div>
+
+  </div>
+  <div class="elicit-footer">
+    <button type="button" class="elicit-skip">Skip</button>
+    <button type="button" class="elicit-submit">Continue to Step 3</button>
+  </div>
+</form>
+
+<style>
+.elicit-example{margin-top:8px;display:flex;align-items:flex-start;gap:10px;flex-wrap:wrap;}
+.elicit-example-btn{flex:0 0 auto;font-size:12px;line-height:1.2;padding:6px 10px;border-radius:6px;border:1px solid var(--color-border-default,#d5d5d5);background:var(--color-bg-secondary,#f6f6f6);color:var(--color-text-secondary,#555);cursor:pointer;white-space:nowrap;font-family:inherit;}
+.elicit-example-btn:hover{background:var(--color-bg-tertiary,#ececec);border-color:var(--color-border-strong,#c2c2c2);}
+.elicit-example-btn.copied{color:var(--color-text-primary,#1f7a3d);border-color:#3a8a4d;}
+.elicit-example-text{flex:1 1 220px;font-size:12px;line-height:1.45;color:var(--color-text-tertiary,#8a8a8a);font-style:italic;}
+</style>
+<script>
+(function(){
+  function fill(btn){
+    var wrap=btn.closest('.elicit-example');
+    var ta=wrap?wrap.previousElementSibling:null;
+    if(!ta||ta.tagName!=='TEXTAREA'){var g=btn.closest('.elicit-group');ta=g?g.querySelector('textarea'):null;}
+    var ex=wrap?wrap.querySelector('.elicit-example-text'):null;
+    if(!ta||!ex)return;
+    ta.value=ex.textContent.trim();
+    ta.dispatchEvent(new Event('input',{bubbles:true}));
+    ta.dispatchEvent(new Event('change',{bubbles:true}));
+    ta.focus();
+    btn.classList.add('copied');
+    var old=btn.getAttribute('data-label')||btn.textContent;
+    btn.setAttribute('data-label',old);
+    btn.textContent='Example added';
+    setTimeout(function(){btn.textContent=old;btn.classList.remove('copied');},1400);
+  }
+  document.addEventListener('click',function(e){
+    var b=e.target.closest&&e.target.closest('.elicit-example-btn');
+    if(b){e.preventDefault();e.stopPropagation();fill(b);}
+  },true);
+})();
+</script>

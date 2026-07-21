@@ -1,0 +1,243 @@
+<form class="elicit">
+  <div class="elicit-header">
+    <svg viewBox="0 0 20 20" fill="currentColor"><path d="M11.586 2a1.5 1.5 0 0 1 1.06.44l2.914 2.914a1.5 1.5 0 0 1 .44 1.06V16.5a1.5 1.5 0 0 1-1.5 1.5h-9a1.5 1.5 0 0 1-1.492-1.347L4 16.5v-13A1.5 1.5 0 0 1 5.5 2zM5.5 3a.5.5 0 0 0-.5.5v13a.5.5 0 0 0 .5.5h9a.5.5 0 0 0 .5-.5V7h-2.5A1.5 1.5 0 0 1 11 5.5V3zm7.04 10.304a.5.5 0 0 1 .92.392c-.295.69-.871 1.304-1.66 1.304-.487 0-.892-.234-1.2-.574-.309.34-.713.574-1.2.574-.486 0-.892-.233-1.2-.574-.31.34-.714.574-1.2.574a.5.5 0 0 1 0-1c.212 0 .52-.18.74-.696l.034-.067a.5.5 0 0 1 .886.067c.221.516.528.696.74.696.213 0 .52-.18.74-.696l.035-.067a.5.5 0 0 1 .885.067c.22.516.527.696.74.696s.519-.18.74-.696m0-4a.5.5 0 0 1 .92.392c-.295.69-.871 1.304-1.66 1.304-.487 0-.892-.234-1.2-.574-.309.34-.713.574-1.2.574-.486 0-.892-.233-1.2-.574-.31.34-.714.574-1.2.574a.5.5 0 0 1 0-1c.212 0 .52-.18.74-.696l.034-.067a.5.5 0 0 1 .886.067c.221.516.528.696.74.696.213 0 .52-.18.74-.696l.035-.067a.5.5 0 0 1 .885.067c.22.516.527.696.74.696s.519-.18.74-.696M12 5.5a.5.5 0 0 0 .5.5h2.293L12 3.207z"/></svg>
+    <span>DPIA details, Step 5</span>
+  </div>
+  <div class="elicit-body">
+
+    <p style="font-size: 14px; color: var(--color-text-secondary); margin: 0 0 1.5rem;">Rate each of the nine standard risks. Likelihood is how probable it is, severity is how bad it would be if it happened, and overall is the combined rating. Rough guide: remote plus minimal is low, probable plus severe is high, most combinations in between are medium.</p>
+
+    <div class="elicit-group">
+      <label class="elicit-question">For the "disproportionate amount of data" risk, what is the project's main purpose in one short phrase?</label>
+      <p style="font-size: 13px; color: var(--color-text-tertiary); margin: 4px 0 8px;">Gets inserted into the risk description. For example: "perform variant association analysis" or "build the participant portal".</p>
+      <textarea class="elicit-textarea" data-name="purpose_phrase" placeholder="short phrase describing the project's main purpose"></textarea>
+    </div>
+
+    <!-- Risk 1: Fairness -->
+    <div class="elicit-group">
+      <label class="elicit-question">Risk 1: Fairness</label>
+      <p style="font-size: 13px; color: var(--color-text-tertiary); margin: 4px 0 8px;">The risk that the processing is not within participants' reasonable expectations, or would surprise them if they knew.</p>
+      <div style="font-size: 13px; font-weight: 500; margin: 8px 0 4px;">Likelihood</div>
+      <div class="elicit-pills" data-name="risk1_likelihood" data-multi="false">
+        <button type="button" class="elicit-pill" data-value="Remote">Remote</button>
+        <button type="button" class="elicit-pill" data-value="Possible">Possible</button>
+        <button type="button" class="elicit-pill" data-value="Probable">Probable</button>
+      </div>
+      <div style="font-size: 13px; font-weight: 500; margin: 12px 0 4px;">Severity</div>
+      <div class="elicit-pills" data-name="risk1_severity" data-multi="false">
+        <button type="button" class="elicit-pill" data-value="Minimal">Minimal</button>
+        <button type="button" class="elicit-pill" data-value="Significant">Significant</button>
+        <button type="button" class="elicit-pill" data-value="Severe">Severe</button>
+      </div>
+      <div style="font-size: 13px; font-weight: 500; margin: 12px 0 4px;">Overall</div>
+      <div class="elicit-pills" data-name="risk1_overall" data-multi="false">
+        <button type="button" class="elicit-pill" data-value="Low">Low</button>
+        <button type="button" class="elicit-pill" data-value="Medium">Medium</button>
+        <button type="button" class="elicit-pill" data-value="High">High</button>
+      </div>
+    </div>
+
+    <!-- Risk 2: Data Quality -->
+    <div class="elicit-group">
+      <label class="elicit-question">Risk 2: Data quality</label>
+      <p style="font-size: 13px; color: var(--color-text-tertiary); margin: 4px 0 8px;">The risk that personal information is not kept accurate, relevant, or up to date.</p>
+      <div style="font-size: 13px; font-weight: 500; margin: 8px 0 4px;">Likelihood</div>
+      <div class="elicit-pills" data-name="risk2_likelihood" data-multi="false">
+        <button type="button" class="elicit-pill" data-value="Remote">Remote</button>
+        <button type="button" class="elicit-pill" data-value="Possible">Possible</button>
+        <button type="button" class="elicit-pill" data-value="Probable">Probable</button>
+      </div>
+      <div style="font-size: 13px; font-weight: 500; margin: 12px 0 4px;">Severity</div>
+      <div class="elicit-pills" data-name="risk2_severity" data-multi="false">
+        <button type="button" class="elicit-pill" data-value="Minimal">Minimal</button>
+        <button type="button" class="elicit-pill" data-value="Significant">Significant</button>
+        <button type="button" class="elicit-pill" data-value="Severe">Severe</button>
+      </div>
+      <div style="font-size: 13px; font-weight: 500; margin: 12px 0 4px;">Overall</div>
+      <div class="elicit-pills" data-name="risk2_overall" data-multi="false">
+        <button type="button" class="elicit-pill" data-value="Low">Low</button>
+        <button type="button" class="elicit-pill" data-value="Medium">Medium</button>
+        <button type="button" class="elicit-pill" data-value="High">High</button>
+      </div>
+    </div>
+
+    <!-- Risk 3: Data Minimisation -->
+    <div class="elicit-group">
+      <label class="elicit-question">Risk 3: Data minimisation</label>
+      <p style="font-size: 13px; color: var(--color-text-tertiary); margin: 4px 0 8px;">The risk that data collected for the project uses a disproportionate amount of data, more than is actually needed.</p>
+      <div style="font-size: 13px; font-weight: 500; margin: 8px 0 4px;">Likelihood</div>
+      <div class="elicit-pills" data-name="risk3_likelihood" data-multi="false">
+        <button type="button" class="elicit-pill" data-value="Remote">Remote</button>
+        <button type="button" class="elicit-pill" data-value="Possible">Possible</button>
+        <button type="button" class="elicit-pill" data-value="Probable">Probable</button>
+      </div>
+      <div style="font-size: 13px; font-weight: 500; margin: 12px 0 4px;">Severity</div>
+      <div class="elicit-pills" data-name="risk3_severity" data-multi="false">
+        <button type="button" class="elicit-pill" data-value="Minimal">Minimal</button>
+        <button type="button" class="elicit-pill" data-value="Significant">Significant</button>
+        <button type="button" class="elicit-pill" data-value="Severe">Severe</button>
+      </div>
+      <div style="font-size: 13px; font-weight: 500; margin: 12px 0 4px;">Overall</div>
+      <div class="elicit-pills" data-name="risk3_overall" data-multi="false">
+        <button type="button" class="elicit-pill" data-value="Low">Low</button>
+        <button type="button" class="elicit-pill" data-value="Medium">Medium</button>
+        <button type="button" class="elicit-pill" data-value="High">High</button>
+      </div>
+    </div>
+
+    <!-- Risk 4: Security (transfer) -->
+    <div class="elicit-group">
+      <label class="elicit-question">Risk 4: Security in transfer</label>
+      <p style="font-size: 13px; color: var(--color-text-tertiary); margin: 4px 0 8px;">The risk that data is not protected while moving between the controller and the supplier.</p>
+      <div style="font-size: 13px; font-weight: 500; margin: 8px 0 4px;">Likelihood</div>
+      <div class="elicit-pills" data-name="risk4_likelihood" data-multi="false">
+        <button type="button" class="elicit-pill" data-value="Remote">Remote</button>
+        <button type="button" class="elicit-pill" data-value="Possible">Possible</button>
+        <button type="button" class="elicit-pill" data-value="Probable">Probable</button>
+      </div>
+      <div style="font-size: 13px; font-weight: 500; margin: 12px 0 4px;">Severity</div>
+      <div class="elicit-pills" data-name="risk4_severity" data-multi="false">
+        <button type="button" class="elicit-pill" data-value="Minimal">Minimal</button>
+        <button type="button" class="elicit-pill" data-value="Significant">Significant</button>
+        <button type="button" class="elicit-pill" data-value="Severe">Severe</button>
+      </div>
+      <div style="font-size: 13px; font-weight: 500; margin: 12px 0 4px;">Overall</div>
+      <div class="elicit-pills" data-name="risk4_overall" data-multi="false">
+        <button type="button" class="elicit-pill" data-value="Low">Low</button>
+        <button type="button" class="elicit-pill" data-value="Medium">Medium</button>
+        <button type="button" class="elicit-pill" data-value="High">High</button>
+      </div>
+    </div>
+
+    <!-- Risk 5: Security (access) -->
+    <div class="elicit-group">
+      <label class="elicit-question">Risk 5: Security of access at the supplier</label>
+      <p style="font-size: 13px; color: var(--color-text-tertiary); margin: 4px 0 8px;">The risk that access to the data at the supplier is not properly controlled or authorised.</p>
+      <div style="font-size: 13px; font-weight: 500; margin: 8px 0 4px;">Likelihood</div>
+      <div class="elicit-pills" data-name="risk5_likelihood" data-multi="false">
+        <button type="button" class="elicit-pill" data-value="Remote">Remote</button>
+        <button type="button" class="elicit-pill" data-value="Possible">Possible</button>
+        <button type="button" class="elicit-pill" data-value="Probable">Probable</button>
+      </div>
+      <div style="font-size: 13px; font-weight: 500; margin: 12px 0 4px;">Severity</div>
+      <div class="elicit-pills" data-name="risk5_severity" data-multi="false">
+        <button type="button" class="elicit-pill" data-value="Minimal">Minimal</button>
+        <button type="button" class="elicit-pill" data-value="Significant">Significant</button>
+        <button type="button" class="elicit-pill" data-value="Severe">Severe</button>
+      </div>
+      <div style="font-size: 13px; font-weight: 500; margin: 12px 0 4px;">Overall</div>
+      <div class="elicit-pills" data-name="risk5_overall" data-multi="false">
+        <button type="button" class="elicit-pill" data-value="Low">Low</button>
+        <button type="button" class="elicit-pill" data-value="Medium">Medium</button>
+        <button type="button" class="elicit-pill" data-value="High">High</button>
+      </div>
+    </div>
+
+    <!-- Risk 6: Security (misuse) -->
+    <div class="elicit-group">
+      <label class="elicit-question">Risk 6: Misuse of participant data</label>
+      <p style="font-size: 13px; color: var(--color-text-tertiary); margin: 4px 0 8px;">The risk of misuse of participant data by the processor, their staff, or their sub processors. Includes things like bank account information if in scope.</p>
+      <div style="font-size: 13px; font-weight: 500; margin: 8px 0 4px;">Likelihood</div>
+      <div class="elicit-pills" data-name="risk6_likelihood" data-multi="false">
+        <button type="button" class="elicit-pill" data-value="Remote">Remote</button>
+        <button type="button" class="elicit-pill" data-value="Possible">Possible</button>
+        <button type="button" class="elicit-pill" data-value="Probable">Probable</button>
+      </div>
+      <div style="font-size: 13px; font-weight: 500; margin: 12px 0 4px;">Severity</div>
+      <div class="elicit-pills" data-name="risk6_severity" data-multi="false">
+        <button type="button" class="elicit-pill" data-value="Minimal">Minimal</button>
+        <button type="button" class="elicit-pill" data-value="Significant">Significant</button>
+        <button type="button" class="elicit-pill" data-value="Severe">Severe</button>
+      </div>
+      <div style="font-size: 13px; font-weight: 500; margin: 12px 0 4px;">Overall</div>
+      <div class="elicit-pills" data-name="risk6_overall" data-multi="false">
+        <button type="button" class="elicit-pill" data-value="Low">Low</button>
+        <button type="button" class="elicit-pill" data-value="Medium">Medium</button>
+        <button type="button" class="elicit-pill" data-value="High">High</button>
+      </div>
+    </div>
+
+    <!-- Risk 7: Security (breach management) -->
+    <div class="elicit-group">
+      <label class="elicit-question">Risk 7: Breach detection and response</label>
+      <p style="font-size: 13px; color: var(--color-text-tertiary); margin: 4px 0 8px;">The risk that personal data breaches are not identified and managed in time or in line with the law.</p>
+      <div style="font-size: 13px; font-weight: 500; margin: 8px 0 4px;">Likelihood</div>
+      <div class="elicit-pills" data-name="risk7_likelihood" data-multi="false">
+        <button type="button" class="elicit-pill" data-value="Remote">Remote</button>
+        <button type="button" class="elicit-pill" data-value="Possible">Possible</button>
+        <button type="button" class="elicit-pill" data-value="Probable">Probable</button>
+      </div>
+      <div style="font-size: 13px; font-weight: 500; margin: 12px 0 4px;">Severity</div>
+      <div class="elicit-pills" data-name="risk7_severity" data-multi="false">
+        <button type="button" class="elicit-pill" data-value="Minimal">Minimal</button>
+        <button type="button" class="elicit-pill" data-value="Significant">Significant</button>
+        <button type="button" class="elicit-pill" data-value="Severe">Severe</button>
+      </div>
+      <div style="font-size: 13px; font-weight: 500; margin: 12px 0 4px;">Overall</div>
+      <div class="elicit-pills" data-name="risk7_overall" data-multi="false">
+        <button type="button" class="elicit-pill" data-value="Low">Low</button>
+        <button type="button" class="elicit-pill" data-value="Medium">Medium</button>
+        <button type="button" class="elicit-pill" data-value="High">High</button>
+      </div>
+    </div>
+
+    <!-- Risk 8: Data exports -->
+    <div class="elicit-group">
+      <label class="elicit-question">Risk 8: Data exports</label>
+      <p style="font-size: 13px; color: var(--color-text-tertiary); margin: 4px 0 8px;">The risk that participant data is sent outside the UK to processors who do not comply with UK GDPR transfer rules.</p>
+      <div style="font-size: 13px; font-weight: 500; margin: 8px 0 4px;">Likelihood</div>
+      <div class="elicit-pills" data-name="risk8_likelihood" data-multi="false">
+        <button type="button" class="elicit-pill" data-value="Remote">Remote</button>
+        <button type="button" class="elicit-pill" data-value="Possible">Possible</button>
+        <button type="button" class="elicit-pill" data-value="Probable">Probable</button>
+      </div>
+      <div style="font-size: 13px; font-weight: 500; margin: 12px 0 4px;">Severity</div>
+      <div class="elicit-pills" data-name="risk8_severity" data-multi="false">
+        <button type="button" class="elicit-pill" data-value="Minimal">Minimal</button>
+        <button type="button" class="elicit-pill" data-value="Significant">Significant</button>
+        <button type="button" class="elicit-pill" data-value="Severe">Severe</button>
+      </div>
+      <div style="font-size: 13px; font-weight: 500; margin: 12px 0 4px;">Overall</div>
+      <div class="elicit-pills" data-name="risk8_overall" data-multi="false">
+        <button type="button" class="elicit-pill" data-value="Low">Low</button>
+        <button type="button" class="elicit-pill" data-value="Medium">Medium</button>
+        <button type="button" class="elicit-pill" data-value="High">High</button>
+      </div>
+    </div>
+
+    <!-- Risk 9: Data retention -->
+    <div class="elicit-group">
+      <label class="elicit-question">Risk 9: Data retention</label>
+      <p style="font-size: 13px; color: var(--color-text-tertiary); margin: 4px 0 8px;">The risk that data is processed for longer than necessary.</p>
+      <div style="font-size: 13px; font-weight: 500; margin: 8px 0 4px;">Likelihood</div>
+      <div class="elicit-pills" data-name="risk9_likelihood" data-multi="false">
+        <button type="button" class="elicit-pill" data-value="Remote">Remote</button>
+        <button type="button" class="elicit-pill" data-value="Possible">Possible</button>
+        <button type="button" class="elicit-pill" data-value="Probable">Probable</button>
+      </div>
+      <div style="font-size: 13px; font-weight: 500; margin: 12px 0 4px;">Severity</div>
+      <div class="elicit-pills" data-name="risk9_severity" data-multi="false">
+        <button type="button" class="elicit-pill" data-value="Minimal">Minimal</button>
+        <button type="button" class="elicit-pill" data-value="Significant">Significant</button>
+        <button type="button" class="elicit-pill" data-value="Severe">Severe</button>
+      </div>
+      <div style="font-size: 13px; font-weight: 500; margin: 12px 0 4px;">Overall</div>
+      <div class="elicit-pills" data-name="risk9_overall" data-multi="false">
+        <button type="button" class="elicit-pill" data-value="Low">Low</button>
+        <button type="button" class="elicit-pill" data-value="Medium">Medium</button>
+        <button type="button" class="elicit-pill" data-value="High">High</button>
+      </div>
+    </div>
+
+    <div class="elicit-group">
+      <label class="elicit-question">Any additional project specific risks?</label>
+      <p style="font-size: 13px; color: var(--color-text-tertiary); margin: 4px 0 8px;">Optional. Describe any extra risks not covered by the nine standard ones. I will ask for ratings in the follow up if you list any.</p>
+      <textarea class="elicit-textarea" data-name="additional_risks" placeholder="Leave blank if none. Otherwise describe each additional risk on its own line."></textarea>
+    </div>
+
+  </div>
+  <div class="elicit-footer">
+    <button type="button" class="elicit-skip">Skip</button>
+    <button type="button" class="elicit-submit">Continue</button>
+  </div>
+</form>

@@ -1,0 +1,75 @@
+<form class="elicit">
+  <div class="elicit-header">
+    <svg viewBox="0 0 20 20" fill="currentColor"><path d="M11.586 2a1.5 1.5 0 0 1 1.06.44l2.914 2.914a1.5 1.5 0 0 1 .44 1.06V16.5a1.5 1.5 0 0 1-1.5 1.5h-9a1.5 1.5 0 0 1-1.492-1.347L4 16.5v-13A1.5 1.5 0 0 1 5.5 2zM5.5 3a.5.5 0 0 0-.5.5v13a.5.5 0 0 0 .5.5h9a.5.5 0 0 0 .5-.5V7h-2.5A1.5 1.5 0 0 1 11 5.5V3zm7.04 10.304a.5.5 0 0 1 .92.392c-.295.69-.871 1.304-1.66 1.304-.487 0-.892-.234-1.2-.574-.309.34-.713.574-1.2.574-.486 0-.892-.233-1.2-.574-.31.34-.714.574-1.2.574a.5.5 0 0 1 0-1c.212 0 .52-.18.74-.696l.034-.067a.5.5 0 0 1 .886.067c.221.516.528.696.74.696.213 0 .52-.18.74-.696l.035-.067a.5.5 0 0 1 .885.067c.22.516.527.696.74.696s.519-.18.74-.696m0-4a.5.5 0 0 1 .92.392c-.295.69-.871 1.304-1.66 1.304-.487 0-.892-.234-1.2-.574-.309.34-.713.574-1.2.574-.486 0-.892-.233-1.2-.574-.31.34-.714.574-1.2.574a.5.5 0 0 1 0-1c.212 0 .52-.18.74-.696l.034-.067a.5.5 0 0 1 .886.067c.221.516.528.696.74.696.213 0 .52-.18.74-.696l.035-.067a.5.5 0 0 1 .885.067c.22.516.527.696.74.696s.519-.18.74-.696M12 5.5a.5.5 0 0 0 .5.5h2.293L12 3.207z"/></svg>
+    <span>DPIA details, Step 7</span>
+  </div>
+  <div class="elicit-body">
+
+    <p style="font-size: 14px; color: var(--color-text-secondary); margin: 0 0 1.5rem;">This step is usually left for approvers to complete after reviewing the draft. You can skip this form entirely, or pre fill any role based fields here. Names can be added later by whoever signs off.</p>
+
+    <div class="elicit-group">
+      <label class="elicit-question">How do you want to handle Step 7?</label>
+      <div class="elicit-pills" data-name="signoff_mode" data-multi="false">
+        <button type="button" class="elicit-pill" data-value="Leave blank for approvers to complete">Leave blank</button>
+        <button type="button" class="elicit-pill" data-value="Pre fill role based fields below">Pre fill roles below</button>
+      </div>
+    </div>
+
+    <div class="elicit-group">
+      <label class="elicit-question">Role approving the measures</label>
+      <p style="font-size: 13px; color: var(--color-text-tertiary); margin: 4px 0 8px;">For example, "Head of Information Governance" or "Project Sponsor". Leave blank to use "[To be completed]".</p>
+      <textarea class="elicit-textarea" data-name="measures_approved_by" placeholder="Role name only. Leave blank to skip."></textarea>
+    </div>
+
+    <div class="elicit-group">
+      <label class="elicit-question">Role approving residual risks</label>
+      <p style="font-size: 13px; color: var(--color-text-tertiary); margin: 4px 0 8px;">The role signing off on any risk that remains after mitigation. Leave blank if unknown.</p>
+      <textarea class="elicit-textarea" data-name="residual_risks_approved_by" placeholder="Role name only. Leave blank to skip."></textarea>
+    </div>
+
+    <div class="elicit-group">
+      <label class="elicit-question">DPO advice, who and when</label>
+      <p style="font-size: 13px; color: var(--color-text-tertiary); margin: 4px 0 8px;">The Data Protection Officer must review the DPIA. Leave blank if the review has not happened yet.</p>
+      <textarea class="elicit-textarea" data-name="dpo_advice_provided" placeholder="Usually the Data Protection Officer, plus a date. Leave blank to skip."></textarea>
+    </div>
+
+    <div class="elicit-group">
+      <label class="elicit-question">Summary of DPO advice</label>
+      <p style="font-size: 13px; color: var(--color-text-tertiary); margin: 4px 0 8px;">Short note on what the DPO advised. Leave blank if the review has not happened.</p>
+      <textarea class="elicit-textarea" data-name="dpo_advice_summary" placeholder="Leave blank to skip."></textarea>
+    </div>
+
+    <div class="elicit-group">
+      <label class="elicit-question">Role that accepts or overrules DPO advice</label>
+      <p style="font-size: 13px; color: var(--color-text-tertiary); margin: 4px 0 8px;">If the advice was overruled, a reason must be recorded in the comments below.</p>
+      <textarea class="elicit-textarea" data-name="dpo_advice_accepted_by" placeholder="Role name only. Leave blank to skip."></textarea>
+    </div>
+
+    <div class="elicit-group">
+      <label class="elicit-question">Comments on acceptance or overruling</label>
+      <textarea class="elicit-textarea" data-name="dpo_advice_comments" placeholder="Leave blank to skip."></textarea>
+    </div>
+
+    <div class="elicit-group">
+      <label class="elicit-question">Role that reviewed consultation responses</label>
+      <textarea class="elicit-textarea" data-name="consultation_reviewed_by" placeholder="Role name only. Leave blank to skip."></textarea>
+    </div>
+
+    <div class="elicit-group">
+      <label class="elicit-question">Comments on consultation responses</label>
+      <p style="font-size: 13px; color: var(--color-text-tertiary); margin: 4px 0 8px;">If the final decision differs from the consultation views, the reason must be recorded here.</p>
+      <textarea class="elicit-textarea" data-name="consultation_comments" placeholder="Leave blank to skip."></textarea>
+    </div>
+
+    <div class="elicit-group">
+      <label class="elicit-question">Role keeping the DPIA under review</label>
+      <p style="font-size: 13px; color: var(--color-text-tertiary); margin: 4px 0 8px;">A DPIA is a living document. Record the role responsible for reviewing it over time.</p>
+      <textarea class="elicit-textarea" data-name="reviewed_by" placeholder="Role name only. Leave blank to skip."></textarea>
+    </div>
+
+  </div>
+  <div class="elicit-footer">
+    <button type="button" class="elicit-skip">Skip</button>
+    <button type="button" class="elicit-submit">Generate the DPIA document</button>
+  </div>
+</form>
